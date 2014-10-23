@@ -1,10 +1,18 @@
 == production_rates sheet ==
 
+This sheet contains initial guesses.  The way we are making our initial guesses is assuming the system is in steady-state, (P/2) - (lambda * 1) = 0, where P is the production rate and lambda is the degradation rate.
+
 == degradation_rates sheet ==
+
+Degradation rates are provided by the user.  Currently we are using data from Belle et al. (2006)
 
 == wt sheet ==
 
+Expression data from the wild type strain.
+
 == dcin5 sheet ==
+
+Expression data from the dCIN5 strain.
 
 == dgln3 sheet ==
 
@@ -24,17 +32,17 @@ We do not need this sheet because it is computed from the replicate (flask) data
 The optimizaiton_parameters sheet should have the following:
 
  optimization_parameter
- alpha
- kk_max
- MaxIter
- TolFun
- MaxFunEval
- TolX
- Sigmoid
- iestimate
- igraph
- fix_P
- fix_b
+ alpha: from the L-curve
+ kk_max: number of times run optimization loop before restarting, residual from when Stephanie working on code
+ MaxIter: number of times it iterates through the optimization scheme, if set too low, will stop before it gets done
+ TolFun: how different two least squares evaluations should be before it says it's not making any improvement
+ MaxFunEval: maximum number of times it will evaluate the least squares cost
+ TolX: how different parameter values have to be before it says it's not making any improvement
+ Sigmoid: =1 if sigmoidal model, =0 if Michaelis-Menten model
+ iestimate =1 if want to estimate parameters and =0 if want to do just one forward run
+ igraph =1 if want graphs, =0 if not want graphs
+ fix_P =1 don't want to estimate, use initial guess and never change, =0 to estimate
+ fix_b =1 don't want to estimate, use initial guess and never change, =0 to estimate
  time
  Strain
  Sheet
