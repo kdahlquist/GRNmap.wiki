@@ -13,6 +13,7 @@
 == dzap1 sheet ==
 
 == concentration_sigmas sheet ==
+We do not need this sheet because it is computed from the replicate (flask) data.
 
 == network sheet ==
 
