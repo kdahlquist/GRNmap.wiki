@@ -10,7 +10,7 @@ empty worksheet
 empty worksheet
 
 ==log2_concentrations==
-BUG: it looks like it is whatever the last strain is in the list is getting output to the output data; can't see where flask is, do not trust this right now.
+BUG: this should correspond to the data from the input sheet, but right now when we run the estimation/forward simulation with the wild type data, this sheet is actually the first three columns of data corresponding to the first three flasks of t15.
 
 ==log2_optimized_concentrations==
 results of forward simulation
