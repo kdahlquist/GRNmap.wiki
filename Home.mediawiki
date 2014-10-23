@@ -1,3 +1,5 @@
 Welcome to the GRNmap wiki!
 
 [[How to format the input file for GRNmap]]
+
+[[How to interpret the output file for GRNmap]]
