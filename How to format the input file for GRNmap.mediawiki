@@ -16,7 +16,7 @@
 
 == network sheet ==
 
-== network weights sheet ==
+== network_weights sheet ==
 
 == optimization_parameters sheet ==
 
