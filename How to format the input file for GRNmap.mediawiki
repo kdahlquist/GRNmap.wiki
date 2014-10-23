@@ -1,3 +1,23 @@
+== production_rates sheet ==
+
+== degradation_rates sheet ==
+
+== wt sheet ==
+
+== dcin5 sheet ==
+
+== dgln3 sheet ==
+
+== dhmo1 sheet ==
+
+== dzap1 sheet ==
+
+== concentration_sigmas sheet ==
+
+== network sheet ==
+
+== network weights sheet ==
+
 == optimization_parameters sheet ==
 
 The optimizaiton_parameters sheet should have the following:
@@ -18,3 +38,7 @@ The optimizaiton_parameters sheet should have the following:
  Strain
  Sheet
  Deletion
+
+== simulation_times sheet ==
+
+== network_b sheet ==
