@@ -6,26 +6,40 @@ This sheet contains initial guesses.  The way we are making our initial guesses 
 
 Degradation rates are provided by the user.  Currently we are using data from Belle et al. (2006)
 
-== wt sheet ==
+== Genetic Strain Sheets ==
 
+You can provide multiple strains and expression data for each strain. Each genetic type will have its own sheet. The sheet has the following columns in order:
+    1. The systematic names of all genes.
+    2. The standard names of all genes.
+    3. The expression data of each gene at a given interval.
+
+=== wt ===
 Expression data from the wild type strain.
 
-== dcin5 sheet ==
+=== dcin5 sheet ===
 
 Expression data from the dCIN5 strain.
 
-== dgln3 sheet ==
+=== dgln3 sheet ===
 
-== dhmo1 sheet ==
+Expression data from the dgln3 strain.
 
-== dzap1 sheet ==
+=== dhmo1 sheet ===
+
+Expression data from the dhmo1 strain.
+
+=== dzap1 sheet ===
+
+Expression data from the dzap1 strain.
 
 == concentration_sigmas sheet ==
 We do not need this sheet because it is computed from the replicate (flask) data.
 
 == network sheet ==
+This sheet contains the adjacency matrix for the GRN. The sheet contains 1's and 0's, with a 1 indicating an edge between two genes and a 0 indicating a lack of an edge.
 
 == network_weights sheet ==
+This sheet contains the weights of all the edges. Since these weights are initial guesses which will optimized by GRNmap, the content of this sheet can be identical to the network sheet.
 
 == optimization_parameters sheet ==
 
@@ -43,10 +57,10 @@ The optimizaiton_parameters sheet should have the following:
  igraph =1 if want graphs, =0 if not want graphs
  fix_P =1 don't want to estimate, use initial guess and never change, =0 to estimate
  fix_b =1 don't want to estimate, use initial guess and never change, =0 to estimate
- time
- Strain
- Sheet
- Deletion
+ time: Includes the different time stamps when data was collected experimentally
+ Strain: A row containing all the strains in the sheet
+ Sheet: A row where each entry is the number of the sheet pertaining to each strain. 
+ Deletion: Gives the index of the gene that has been deleted in each strain.
 
 == simulation_times sheet ==
 
