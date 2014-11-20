@@ -1,0 +1,35 @@
+Once we have created a version of the software that we are ready to release, we have to take following steps. 
+
+1. At this point we have updated the MATLAB code in the beta branch. [Merge](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) the beta branch with the master branch. You do this by first switching to the master branch, then using git merge to merge in the beta branch.
+
+    ``` bash
+    $ git checkout master
+    Switched to branch 'master' 
+    $ git merge beta
+    ```
+
+2. You should already be in the master branch at this point. Now we must create a tag. The version number convention that we follow is that the release versions of GRNmap will be of the form version x.a, where x is any number and a is even. So version 1.2, 2.0,6.80, 3.12 are all release versions, since the number after the point is en even number.
+
+   You create a tag with the following code.
+    ```bash
+    # git tag -a [version name] -m "[comment]"
+    # example
+    git tag -a v1.6 -m "GRNmap version v1.6"
+    ```
+
+   If we type git tag we should see the previous tags along with our new tag.
+
+    ```bash
+    $ git tag
+    v1.0
+    v1.2
+    v1.4
+    v1.6
+    ```
+3. Now that we have the tag we're almost ready for the release. Use MATLAB to create an executable of the code. Remember, we never commit this executable. Rather, we commit the different versions of the MATLAB code from which we can compile the executable.
+
+4. Take the executable, the most recent version of the [MATLAB Runtime Compiler library](http://www.mathworks.com/products/compiler/mcr/), and any other files we want to include in the release and put them in a zip file. Here are instructions for zipping files in [Windows](http://windows.microsoft.com/en-us/windows-8/zip-unzip-files) and [Mac](http://support.apple.com/kb/ph4048). 
+
+5. Once we have the zip file, go to the GRNmap repository and go to the release sections. It should be in the ribbon close to the top of the page. Once you're in the Release Page, click on the "Draft a new release" button. Here, choose the tag we've just created in the master branch. The tag version should say something like vx.x@Target:master. Input the title and the description of the new version. Upload the zip file containing the executable into the section that says "Attach binaries by dropping them here or selecting them."
+
+6. Save the release as a draft. When all team members are satisfied with the draft, release the draft by clicking on "Release Draft".
