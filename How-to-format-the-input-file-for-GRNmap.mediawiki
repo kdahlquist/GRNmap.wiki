@@ -4,7 +4,7 @@ This sheet contains initial guesses for the production rate parameters, ''P''.  
 
 == degradation_rates sheet ==
 
-Degradation rates are provided by the user.  Currently we are using data from Belle et al. (2006)
+This sheet contains degradation rates, which are provided by the user.  Currently, the Dahlquist Lab is using data based on published protein half-life data from [http://www.pnas.org/content/103/35/13004 Belle et al. (2006)]. We converted the half-life data values to the degradation rates by taking the natural log of the half-life and dividing by 2.  The sheet should contain three columns (from left to right) entitled, "SystematicName", "StandardName", and "DegradationRate".  The SytematicName refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.  The StandardName refers to the corresponding Standard Name for that gene from SGD, for example, ACE2.  The "DegradationRate" column should then contain the degradation rate as described above.
 
 == Genetic Strain Sheets ==
 
