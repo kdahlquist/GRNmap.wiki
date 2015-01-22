@@ -1,0 +1,1 @@
+Here is a [documentations guide.](http://www.mathworks.com/matlabcentral/fileexchange/46056-matlab-style-guidelines-2-0)
