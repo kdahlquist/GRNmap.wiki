@@ -1,6 +1,6 @@
 == production_rates sheet ==
 
-This sheet contains initial guesses for the production rate parameters, ''P''.  Assuming that the system is in steady state with the relative expression of all genes equal to 1, (P/2) - lambda = 0, where lambda is the degradation rate, is a reasonable initial guess.
+This sheet contains initial guesses for the production rate parameters, ''P''.  Assuming that the system is in steady state with the relative expression of all genes equal to 1, (P/2) - lambda = 0, where lambda is the degradation rate, is a reasonable initial guess.  The sheet should contain three columns (from left to right) entitled, "SystematicName", "StandardName", and "production_rates".  The SytematicName refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.  The StandardName refers to the corresponding Standard Name for that gene from SGD, for example, ACE2.  The "production_rates" column should then contain the initial guesses for the ''P'' parameter as described above.
 
 == degradation_rates sheet ==
 
