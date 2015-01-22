@@ -76,3 +76,5 @@ Timepoints (in minutes) at which to evaluate the differential equations in the f
  time 0 10 20 30 40 50 60
 
 == network_b sheet ==
+
+This sheet has the same format as the “production_rates” sheet above.  These are the initial guesses for the estimation of the ''b'' parameters.  (note: double-check this claim about formatting).
