@@ -1,6 +1,6 @@
 == production_rates sheet ==
 
-This sheet contains initial guesses.  The way we are making our initial guesses is assuming the system is in steady-state, (P/2) - (lambda * 1) = 0, where P is the production rate and lambda is the degradation rate.
+This sheet contains initial guesses for the production rate parameters, ''P''.  Assuming that the system is in steady state with the relative expression of all genes equal to 1, (P/2) - lambda = 0, where lambda is the degradation rate, is a reasonable initial guess.
 
 == degradation_rates sheet ==
 
