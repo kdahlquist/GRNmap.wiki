@@ -48,11 +48,12 @@ Adjacency matrix representation of the gene regulatory network.  The columns cor
 * Each cell in the matrix should then contain a zero (0) if there is no regulatory relationship between those two transcription factors, or a one (1) if there is a regulatory relationship between them. Again, the columns correspond to the transcription factors and the rows correspond to the target genes controlled by those transcription factors.
 
 == network_weights sheet ==
-This sheet contains the weights of all the edges. Since these weights are initial guesses which will optimized by GRNmap, the content of this sheet can be identical to the network sheet.
+
+The same format as the “network” sheet above.  These are the initial guesses for the estimation of the weight parameters, ''w''. Since these weights are initial guesses which will optimized by GRNmap, the content of this sheet can be identical to the network sheet.
 
 == optimization_parameters sheet ==
 
-The optimizaiton_parameters sheet should have the following:
+The optimization_parameters sheet should have the following:
 
  optimization_parameter
  alpha: from the L-curve
