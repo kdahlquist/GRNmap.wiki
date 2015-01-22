@@ -6,9 +6,9 @@ This sheet contains initial guesses for the production rate parameters, ''P''.  
 
 This sheet contains degradation rates, which are provided by the user.  Currently, the Dahlquist Lab is using data based on published protein half-life data from [http://www.pnas.org/content/103/35/13004 Belle et al. (2006)]. We converted the half-life data values to the degradation rates by taking the natural log of the half-life and dividing by 2.  The sheet should contain three columns (from left to right) entitled, "SystematicName", "StandardName", and "DegradationRate".  The SytematicName refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.  The StandardName refers to the corresponding Standard Name for that gene from SGD, for example, ACE2.  The "DegradationRate" column should then contain the degradation rate as described above.
 
-== Genetic Strain Sheets ==
+== Expression Data Sheets for Individual Yeast Strains ==
 
-You can provide multiple strains and expression data for each strain. Each genetic type will have its own sheet. The sheet has the following columns in order:
+Expression data can be provided for multiple strains of yeast (for example, the wild type strain and a transcription factor deletion strain). Each strain will have its own sheet in the workbook. Each sheet should be given a unique name corresponding to the name of the strain and have the following columns in order:
     1. The systematic names of all genes.
     2. The standard names of all genes.
     3. The expression data of each gene at a given interval.
