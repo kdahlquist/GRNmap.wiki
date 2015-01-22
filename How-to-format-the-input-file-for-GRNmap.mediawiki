@@ -16,26 +16,27 @@ Expression data can be provided for multiple strains of yeast (for example, the 
 The Dahlquist Lab data input workbook has the following strain sheets:
 
 === wt sheet ===
-Log2 expression data from the BY4741 wild type strain.
+Log2 expression data from the BY4741 wild type strain at 15, 30, and 60 minutes of cold shock.
 
 === dcin5 sheet ===
 
-Log2 expression data from the BY4741 CIN5 deletion strain.
+Log2 expression data from the BY4741 CIN5 deletion strain at 15, 30, and 60 minutes of cold shock.
 
 === dgln3 sheet ===
 
-Log2 expression data from the BY4741 GLN3 deletion strain.
+Log2 expression data from the BY4741 GLN3 deletion strain at 15, 30, and 60 minutes of cold shock.
 
 === dhmo1 sheet ===
 
-Log2 expression data from the BY4741 HMO1 deletion strain.
+Log2 expression data from the BY4741 HMO1 deletion strain at 15, 30, and 60 minutes of cold shock.
 
 === dzap1 sheet ===
 
-Log2 expression data from the BY4741 ZAP1 deletion strain.
+Log2 expression data from the BY4741 ZAP1 deletion strain at 15, 30, and 60 minutes of cold shock.
 
 == concentration_sigmas sheet ==
-We do not need this sheet because it is computed from the replicate (flask) data.
+
+Standard deviations of the replicate expression data.  This sheet is a holdover from previous versions of the model.  We no longer need this sheet in the input workbook because it is computed from the replicate (flask) data. However, the computed standard deviations should then appear as output sheets, one for each strain.  
 
 == network sheet ==
 This sheet contains the adjacency matrix for the GRN. The sheet contains 1's and 0's, with a 1 indicating an edge between two genes and a 0 indicating a lack of an edge.
