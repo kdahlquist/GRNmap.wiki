@@ -1,36 +1,38 @@
 == production_rates sheet ==
 
-This sheet contains initial guesses for the production rate parameters, ''P''.  Assuming that the system is in steady state with the relative expression of all genes equal to 1, (P/2) - lambda = 0, where lambda is the degradation rate, is a reasonable initial guess.  The sheet should contain three columns (from left to right) entitled, "SystematicName", "StandardName", and "production_rates".  The SytematicName refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.  The StandardName refers to the corresponding Standard Name for that gene from SGD, for example, ACE2.  The "production_rates" column should then contain the initial guesses for the ''P'' parameter as described above.
+This sheet contains initial guesses for the production rate parameters, ''P'', for all genes in the network.  Assuming that the system is in steady state with the relative expression of all genes equal to 1, (P/2) - lambda = 0, where lambda is the degradation rate, is a reasonable initial guess.  The sheet should contain three columns (from left to right) entitled, "SystematicName", "StandardName", and "production_rates".  The SytematicName refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.  The StandardName refers to the corresponding Standard Name for that gene from SGD, for example, ACE2.  The "production_rates" column should then contain the initial guesses for the ''P'' parameter as described above.
 
 == degradation_rates sheet ==
 
-This sheet contains degradation rates, which are provided by the user.  Currently, the Dahlquist Lab is using data based on published protein half-life data from [http://www.pnas.org/content/103/35/13004 Belle et al. (2006)]. We converted the half-life data values to the degradation rates by taking the natural log of the half-life and dividing by 2.  The sheet should contain three columns (from left to right) entitled, "SystematicName", "StandardName", and "DegradationRate".  The SytematicName refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.  The StandardName refers to the corresponding Standard Name for that gene from SGD, for example, ACE2.  The "DegradationRate" column should then contain the degradation rate as described above.
+This sheet contains degradation rates for all genes in the network, which are provided by the user.  Currently, the Dahlquist Lab is using data based on published protein half-life data from [http://www.pnas.org/content/103/35/13004 Belle et al. (2006)]. We converted the half-life data values to the degradation rates by taking the natural log of the half-life and dividing by 2.  The sheet should contain three columns (from left to right) entitled, "SystematicName", "StandardName", and "DegradationRate".  The SytematicName refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.  The StandardName refers to the corresponding Standard Name for that gene from SGD, for example, ACE2.  The "DegradationRate" column should then contain the degradation rate as described above.
 
 == Expression Data Sheets for Individual Yeast Strains ==
 
 Expression data can be provided for multiple strains of yeast (for example, the wild type strain and a transcription factor deletion strain). Each strain will have its own sheet in the workbook. Each sheet should be given a unique name corresponding to the name of the strain and have the following columns in order:
-    1. The systematic names of all genes.
-    2. The standard names of all genes.
-    3. The expression data of each gene at a given interval.
+# "SystematicName": list of all Systematic Names of the genes in the network.  The Sytematic Name refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.
+# "StamdardName": The Standard Names of all genes the genes in the network, corresponding to the Systematic Names above, for example, ACE2.
+# The next series of columns should contain the log2 expression data for each gene at a given timepoint.  the column header should be the time at which the data were collected, without any units.  For example, the 15 minute timepoint would have a column header "15" and the 30 minute timepoint would have the column header "30".  GRNmap supports replicate data for each of the timepoints.  Replicate data for the same timepoint should be in columns immediately next to each other and have the same column headers.  For example, three replicates of the 15 minute timepoint would have "15", "15", "15" as the column headers.
 
-=== wt ===
-Expression data from the wild type strain.
+The Dahlquist Lab data input workbook has the following strain sheets:
+
+=== wt sheet ===
+Log2 expression data from the BY4741 wild type strain.
 
 === dcin5 sheet ===
 
-Expression data from the dCIN5 strain.
+Log2 expression data from the BY4741 CIN5 deletion strain.
 
 === dgln3 sheet ===
 
-Expression data from the dgln3 strain.
+Log2 expression data from the BY4741 GLN3 deletion strain.
 
 === dhmo1 sheet ===
 
-Expression data from the dhmo1 strain.
+Log2 expression data from the BY4741 HMO1 deletion strain.
 
 === dzap1 sheet ===
 
-Expression data from the dzap1 strain.
+Log2 expression data from the BY4741 ZAP1 deletion strain.
 
 == concentration_sigmas sheet ==
 We do not need this sheet because it is computed from the replicate (flask) data.
