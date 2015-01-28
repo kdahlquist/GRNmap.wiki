@@ -1,1 +1,1 @@
-Please see the [GRNmap State Diagram.pdf](https://github.com/kdahlquist/GRNmap/tree/master/documents).
+Please see the [GRNmap Activity Diagram.pdf](https://github.com/kdahlquist/GRNmap/tree/master/documents).
