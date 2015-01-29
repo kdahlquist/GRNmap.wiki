@@ -1,1 +1,1 @@
-Please see the [GRNmap Activity Diagram.pdf](https://github.com/kdahlquist/GRNmap/tree/master/documents).
+![](https://raw.githubusercontent.com/kdahlquist/GRNmap/master/documents/GRNmap%20Activity%20Diagram.jpg).
