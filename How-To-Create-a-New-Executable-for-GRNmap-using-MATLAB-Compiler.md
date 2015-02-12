@@ -1,6 +1,7 @@
 Once we are satisfied with our MATLAB code, we can compile the GRNmap code into an executable which will be distributed on GitHub and our website.
 
 To make the executable file for MATLAB:
+
 1. Download all the MATLAB code for GRNmap and save in a single directory.
 
 2. Open MATLAB and go to the directory titled "matlab".
