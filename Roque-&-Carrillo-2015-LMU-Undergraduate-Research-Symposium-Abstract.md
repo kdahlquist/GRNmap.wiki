@@ -1,5 +1,5 @@
 Title:
-￼Software Refactoring and Usability Enhancement for GRNmap, a Gene Regulatory Network Modeling Application
+Software Refactoring and Usability Enhancement for GRNmap, a Gene Regulatory Network Modeling Application
 
 Working-Abstract:
 
