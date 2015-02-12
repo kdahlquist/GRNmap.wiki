@@ -14,4 +14,6 @@ To make the executable file for MATLAB:
 
 6. Write the application name and click the checkbox for "Runtime included in package".
 
-7. Click on the green check symbol named "Package".
+7. Make sure that all the ".m" files are under "Files required for your application to run". If not, click on the plus sign at the lower right corner and add the files.
+
+8. Click on the green check symbol named "Package".
