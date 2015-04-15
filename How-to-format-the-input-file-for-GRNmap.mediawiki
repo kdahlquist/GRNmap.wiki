@@ -72,8 +72,7 @@ The optimization_parameters sheet should have the following:
 
 == simulation_times sheet ==
 
-Timepoints (in minutes) at which to evaluate the differential equations in the forward simulation.  The word "time" should appear in cell A1 and all cells to the right should contain numbers of increasing value with no units.  For example:
- time 0 10 20 30 40 50 60
+Note: This sheet has been removed from recent releases as this information was folded into the optimization parameters sheet.
 
 == network_b sheet ==
 
