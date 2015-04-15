@@ -1,0 +1,1 @@
+For GRNmap we will have the following file hierarchy for the testing
