@@ -8,7 +8,7 @@ Once we have created a version of the software that we are ready to release, we 
     $ git merge beta
     ```
 
-2. You should already be in the master branch at this point. Now we must create a tag. The version number convention that we follow is that the release versions of GRNmap will be of the form version x.a, where x is any number and a is even. So version 1.2, 2.0,6.80, 3.12 are all release versions, since the number after the point is en even number.
+2. You should already be in the master branch at this point. Now we must create a tag. The version number convention that we follow is that the release versions of GRNmap will be of the form version x.a, where x is any number and a is even. So versions 1.2, 2.0,6.80, and 3.12 are all release versions, since the number after the point is an even number.
 
    You create a tag with the following code.
     ```bash
