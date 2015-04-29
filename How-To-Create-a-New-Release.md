@@ -12,9 +12,9 @@ Once we have created a version of the software that we are ready to release, we 
 
    You create a tag with the following code.
     ```bash
-    # git tag -a [version name] -m "[comment]"
+    # git tag [version name] [commit number]
     # example
-    git tag -a v1.6 -m "GRNmap version v1.6"
+    git tag "v1.0.6" 3fe4520093
     ```
 
    If we type git tag we should see the previous tags along with our new tag.
