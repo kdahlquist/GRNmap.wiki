@@ -76,4 +76,4 @@ Note: This sheet has been removed from recent releases as this information was f
 
 == network_b sheet ==
 
-This sheet has the same format as the “production_rates” sheet above.  These are the initial guesses for the estimation of the ''b'' parameters.  (note: double-check this claim about formatting).
+These are the initial guesses for the estimation of the ''b'' parameters.  There should be two columns.  The left-most column should contain the header "StandardName" and list the standard names for the genes in the model in the same order as in the other sheets.  The second column should have the header "Threshold Value" and contain the initial guesses, typically all 0.
