@@ -61,10 +61,11 @@ The optimization_parameters sheet should have the following:
 * makeGraphs =1 to output graphs; =0 to not output graphs
 * fix_P =1 if the user does not want to estimate the production rate, ''P'', parameter, use initial guess and never change; =0 to estimate
 * fix_b =1 if the user does not want to estimate the ''b'' parameter, use initial guess and never change; =0 to estimate
-* simtime: A row containing a list of the time points when the data was collected experimentally.  Should correspond to the timepoint column headers in the expression sheets.
+* time: A row containing a list of the time points when the data was collected experimentally.  Should correspond to the timepoint column headers in the expression sheets.
 * Strain: A row containing a list of all of the strains for which there is expression data in the workbook.  Should correspond to the names of the sheets for each strain.
 * Sheet: A row where each entry is the order number of the sheet (left to right) that corresponds to the list of strains above. 
 * Deletion: Gives the index of the gene in the network sheet that has been deleted in each strain listed above.  For example, if data has been provided for the CIN5 deletion strain, then give the index number from the network sheet corresponding to CIN5.
+* simtime: A row containing a list of the time points at which to evaluate the differential equations to generate the simulated data.  This does not need to correspond to the actual measurement times, but should be in the same units (e.g. minutes).
 
 == network_b sheet ==
 
