@@ -1,3 +1,5 @@
+Note: this page is currently out-of-date with v1.0.6 of GRNmap.
+
 These are the worksheets that are created in the GRNmap output file:
 
 == Sheet1 ==
