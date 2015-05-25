@@ -34,10 +34,6 @@ Log2 expression data from the BY4741 HMO1 deletion strain at 15, 30, and 60 minu
 
 Log2 expression data from the BY4741 ZAP1 deletion strain at 15, 30, and 60 minutes of cold shock.
 
-== concentration_sigmas sheet ==
-
-Standard deviations of the replicate expression data.  This sheet is a holdover from previous versions of the model.  We no longer need this sheet in the input workbook because it is computed from the replicate (flask) data. However, the computed standard deviations should then appear as output sheets, one for each strain.  
-
 == network sheet ==
 
 Adjacency matrix representation of the gene regulatory network.  The columns correspond to the transcription factors and the rows correspond to the target genes controlled by those transcription factors.  A “1” means there is an edge connecting them and a “0” means that there is no edge connecting them.  
