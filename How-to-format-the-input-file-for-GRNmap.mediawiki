@@ -66,10 +66,6 @@ The optimization_parameters sheet should have the following:
 * Sheet: A row where each entry is the order number of the sheet (left to right) that corresponds to the list of strains above. 
 * Deletion: Gives the index of the gene in the network sheet that has been deleted in each strain listed above.  For example, if data has been provided for the CIN5 deletion strain, then give the index number from the network sheet corresponding to CIN5.
 
-== simulation_times sheet ==
-
-Note: This sheet has been removed from recent releases as this information was folded into the optimization parameters sheet.
-
 == network_b sheet ==
 
 These are the initial guesses for the estimation of the ''b'' parameters.  There should be two columns.  The left-most column should contain the header "StandardName" and list the standard names for the genes in the model in the same order as in the other sheets.  The second column should have the header "Threshold Value" and contain the initial guesses, typically all 0.
