@@ -14,3 +14,6 @@ If fix_b = 0 from the optimization parameters input worksheet, this sheet is cre
 
 ==network_optimized_weights sheet==
 The values contained in this sheet show the magnitude and regulatory relationship between the transcription factors (genes located in the very first row) and the target genes (genes in the leftmost column). Cell A1 contains the text "rows genes affected/cols genes controlling" as a reminder of the direction of the regulatory relationships specified by the adjacency matrix. If the value in the cell is negative, the target gene is repressed. If the value is positive, the target gene is activated. A value of 0 means that the gene is not being regulated.
+
+==optimization_diagnostics sheet==
+Under construction. See Issue #88 for more info on functionality.
