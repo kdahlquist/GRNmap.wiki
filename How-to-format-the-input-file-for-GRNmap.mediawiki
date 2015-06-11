@@ -51,20 +51,20 @@ The same format as the “network” sheet above.  These are the initial guesses
 
 The optimization_parameters sheet should have the following:
 * alpha: Penalty term weighting (from the L-curve analysis)
-* kk_max: Number of times to re-run the optimization loop: in some cases re-starting the optimization loop can improve performance of the estimation.
+* kk_max: Number of times to re-run the optimization loop. In some cases re-starting the optimization loop can improve performance of the estimation.
 * MaxIter: Number of times MATLAB iterates through the optimization scheme. If this is set too low, MATLAB will stop before the parameters are optimized.
-* TolFun: How different two least squares evaluations should be before it says it's not making any improvement
-* MaxFunEval: maximum number of times it will evaluate the least squares cost
-* TolX:  How close successive least squares cost evaluations should be before MATLAB determines that it is not making any improvement.
+* TolFun: How different two least squares evaluations should be before the program determines that it is not making any improvement
+* MaxFunEval: maximum number of times the program will evaluate the least squares cost
+* TolX:  How close successive least squares cost evaluations should be before the program determines that it is not making any improvement.
 * Sigmoid: =1 if sigmoidal model, =0 if Michaelis-Menten model
 * estimateParams =1 if want to estimate parameters and =0 if the user wants to do just one forward run
 * makeGraphs =1 to output graphs; =0 to not output graphs
-* fix_P =1 if the user does not want to estimate the production rate, ''P'', parameter, use initial guess and never change; =0 to estimate
-* fix_b =1 if the user does not want to estimate the ''b'' parameter, use initial guess and never change; =0 to estimate
-* time: A row containing a list of the time points when the data was collected experimentally.  Should correspond to the timepoint column headers in the expression sheets.
-* Strain: A row containing a list of all of the strains for which there is expression data in the workbook.  Should correspond to the names of the sheets for each strain.
+* fix_P =1 if the user does not want to estimate the production rate, ''P'', parameter, just use the initial guess and never change; =0 to estimate
+* fix_b =1 if the user does not want to estimate the ''b'' parameter, just use the initial guess and never change; =0 to estimate
+* time: A row containing a list of the time points when the data was collected experimentally.  Should correspond to the timepoint column headers in the STRAIN_log2_expression sheets.
+* Strain: A row containing a list of all of the strains for which there is expression data in the workbook.  Should correspond to the "STRAIN" portion of the names of the STRAIN_log2_expression sheets for each strain.
 * Sheet: A row where each entry is the order number of the sheet (left to right) that corresponds to the list of strains above. 
-* Deletion: Gives the index of the gene in the network sheet that has been deleted in each strain listed above.  For example, if data has been provided for the CIN5 deletion strain, then give the index number from the network sheet corresponding to CIN5.
+* Deletion: Gives the index of the gene in the network sheet that has been deleted in each strain listed above.  For example, if data has been provided for the CIN5 deletion strain, then give the index number from the network sheet corresponding to CIN5, counting from the first gene in the list.
 * simtime: A row containing a list of the time points at which to evaluate the differential equations to generate the simulated data.  This does not need to correspond to the actual measurement times, but should be in the same units (e.g. minutes).
 
 == threshold_b sheet ==
