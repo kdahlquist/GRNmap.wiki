@@ -6,7 +6,7 @@ One worksheet is created for each strain specified in the optimization_parameter
 ==STRAIN_sigmas sheet==
 This sheet contains the "SystematicName" and "StandardName" just like in the worksheet described above. It contains the standard deviation of the log2 fold changes from the input sheet.
 
-==STRAIN_production_rates sheet==
+==optimized_production_rates sheet==
 If fix_P = 0 from the optimization_parameters input worksheet, this sheet is created. This sheet contains the "SystematicName" and "StandardName" just like in the worksheet described above. It overwrites initial guesses from the production_rates worksheet with the optimized production rates.
 
 ==optimized_threshold_b sheet==
