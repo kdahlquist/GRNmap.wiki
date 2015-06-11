@@ -12,6 +12,7 @@ Expression data can be provided for either a single strain or multiple strains o
 # "SystematicName": list of all Systematic Names of the genes in the network.  The Sytematic Name refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.
 # "StandardName": The Standard Names of all genes the genes in the network, corresponding to the Systematic Names above, for example, ACE2. The genes should be listed in the same order in all the sheets in the Excel workbook.
 # The next series of columns should contain the expression data for each gene at a given timepoint given as log2 ratios (log2 fold changes).  The column header should be the time at which the data were collected, without any units.  For example, the 15 minute timepoint would have a column header "15" and the 30 minute timepoint would have the column header "30".  GRNmap supports replicate data for each of the timepoints.  Replicate data for the same timepoint should be in columns immediately next to each other and have the same column headers.  For example, three replicates of the 15 minute timepoint would have "15", "15", "15" as the column headers.
+# If data are provided for multiple strains, each strain should have data for the same timepoints.
 
 The Dahlquist Lab data input workbook has the following strain sheets:
 
