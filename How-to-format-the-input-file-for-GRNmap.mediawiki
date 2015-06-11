@@ -51,7 +51,7 @@ The same format as the “network” sheet above.  These are the initial guesses
 
 The optimization_parameters sheet should have the following:
 * alpha: Penalty term weighting (from the L-curve analysis)
-* kk_max: Number of times to re-run the optimization loop: in some cases re-starting the optimization loop can improve performance of the estimation. (Residual from when Stephanie was working on the code).
+* kk_max: Number of times to re-run the optimization loop: in some cases re-starting the optimization loop can improve performance of the estimation.
 * MaxIter: Number of times MATLAB iterates through the optimization scheme. If this is set too low, MATLAB will stop before the parameters are optimized.
 * TolFun: How different two least squares evaluations should be before it says it's not making any improvement
 * MaxFunEval: maximum number of times it will evaluate the least squares cost
