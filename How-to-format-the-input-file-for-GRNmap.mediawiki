@@ -14,7 +14,7 @@ Expression data can be provided for either a single strain or multiple strains o
 # The next series of columns should contain the expression data for each gene at a given timepoint given as log2 ratios (log2 fold changes).  The column header should be the time at which the data were collected, without any units.  For example, the 15 minute timepoint would have a column header "15" and the 30 minute timepoint would have the column header "30".  GRNmap supports replicate data for each of the timepoints.  Replicate data for the same timepoint should be in columns immediately next to each other and have the same column headers.  For example, three replicates of the 15 minute timepoint would have "15", "15", "15" as the column headers.
 # If data are provided for multiple strains, each strain should have data for the same timepoints.
 
-The Dahlquist Lab data input workbook has the following strain sheets:
+For example, the 21-genes_50-edges_Dahlquist-data_MM_estimation.xls and 21-genes_50-edges_Dahlquist-data_Sigmoid_estimation.xls input workbooks found in the test_files > data_samples directory on GitHub has the following STRAIN_log2_expression sheets:
 
 === wt_log2_expression sheet ===
 Log2 fold change expression data from the BY4741 wild type strain at 15, 30, and 60 minutes of cold shock.
