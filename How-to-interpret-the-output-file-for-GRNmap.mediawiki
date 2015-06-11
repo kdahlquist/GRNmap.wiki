@@ -1,4 +1,4 @@
-All input worksheets are preserved in the output Excel file. These are the new worksheets created in the GRNmap output file:
+All input worksheets are preserved in the output Excel file. See [https://github.com/kdahlquist/GRNmap/wiki/How-to-format-the-input-file-for-GRNmap this page] for a description of those sheets. These are the new worksheets created in the GRNmap output file:
 
 ==strain designation_log2_optimized_expression sheet==
 This sheet is created for each strain specified. It contains the "SystematicName" and the "StandardName" in the first two columns in accordance to the "log2_expression" sheets from the input file. The rest of row 1 contains the time points specified in "simtime" from the optimization_parameters input worksheet. The values in each cell for the remainder of the sheet correspond to the estimated gene expression for each time points. 
