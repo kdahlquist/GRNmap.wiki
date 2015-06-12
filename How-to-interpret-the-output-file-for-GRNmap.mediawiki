@@ -16,4 +16,12 @@ If fix_b = 0 from the optimization parameters sheet in the input workbook, the t
 If estimateParams = 1 in the optimization_parameters sheet in the input workbook, the weight parameters, ''w'', are estimated and this sheet is created.  The format of this sheet is the same as the "network" sheet in the input workbook.  However, the "1's" of the adjacency matrix are replaced by the estimated ''w'' parameters.  These values represent the magnitude and sign of the regulatory relationship between the transcription factors (genes located in the very first row) and the target genes (genes in the leftmost column). Cell A1 contains the text "rows genes affected/cols genes controlling" as a reminder of the direction of the regulatory relationships specified by the adjacency matrix. If the value in the cell is negative, the target gene is repressed. If the value is positive, the target gene is activated. A value of 0 means that there is no regulatory relationship between those two transcription factors.
 
 ==optimization_diagnostics sheet==
-Under construction. See [[Issue #88 | https://github.com/kdahlquist/GRNmap/issues/88]] for more info on functionality.
+This worksheet contains some diagnostic information about the estimation that can be used to evaluate the performance of the model.  The following information is presented.
+* Top block
+** LSE: the value of the overall least squares error for the estimation
+** Penalty: 
+** min LSE: the value of the minimum least squares error for the estimation that could be achieved given this particular set of expression data
+** iteration count: the count of the total number of iterations through the optimization algorithm when the program finished
+* The bottom block of data has gene-specific information. 
+** The left column, entitled "Gene", lists the StandardNames of the genes in the regulatory network, in the order they appear in the other worksheets.  
+** Each column to the right is entitled "STRAIN SSE", where the word STRAIN is replaced by the strain designation from the optimization_parameters sheet in the input workbook, for example "wt SSE".  The SSE value is the sum of squares of error comparing the simulated expression data found in that particular strain's STRAIN_log2_optimized_expression sheet to the experimental data found in the corresponding STRAIN_log2_expression sheet.  The SSE gives an indication of how well the model fits each individual gene's data, whereas the LSE value in the top block indicates the overall peformance of the model across all the genes.
