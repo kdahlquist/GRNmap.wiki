@@ -7,7 +7,7 @@ One worksheet is created for each strain specified in the optimization_parameter
 One worksheet is created for each strain specified in the optimization_parameters sheet in the input workbook.  The word "STRAIN" is replaced by the actual strain designation, e.g., wt_sigmas.  This worksheet contains the "SystematicName" and the "StandardName" in the first two columns in accordance to the "STRAIN_log2_expression" sheets from the input file. There is then one column for each timepoint specified by the "time" parameter in the optimization_diagnostics sheet in the input workbook.  The values are the standard deviations of the log2 fold changes of expression for each gene and timepoint computed from the data contained in the corresponding STRAIN_log2_expression sheet.
 
 ==optimized_production_rates sheet==
-If fix_P = 0 from the optimization_parameters input worksheet, this sheet is created. This sheet contains the "SystematicName" and "StandardName" just like in the worksheet described above. It overwrites initial guesses from the production_rates worksheet with the optimized production rates.
+If fix_P = 0 in the optimization_parameters input worksheet, the production rates are estimated and this sheet is created. This sheet contains the "SystematicName" and "StandardName" just like in the worksheet described above. It overwrites initial guesses from the production_rates worksheet with the optimized production rates.
 
 ==optimized_threshold_b sheet==
 If fix_b = 0 from the optimization parameters input worksheet, this sheet is created. This sheet contains the "SystematicName" and "StandardName" just like in the worksheet described above. The third column contains the estimated thresholds for each gene in the network.
