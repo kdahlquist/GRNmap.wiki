@@ -1,4 +1,4 @@
-This is a list of the global variables that GRNmap uses to pass values from function to function and what each of them hold:
+This is a list of the global variables that GRNmap uses to pass values from each of its function and what each of the variables hold:
 
 * adjacency_mat: adjacency matrix from worksheet "network" in Excel input spreadsheet; matrix form of gene regulatory network
 * alpha: number that adjusts the penalty term so that estimation does not increase too much
