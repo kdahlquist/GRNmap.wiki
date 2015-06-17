@@ -21,6 +21,7 @@ This is a list of the global variables that GRNmap uses to pass values from each
 * lse_out: least squares error calculated for each iteration
 * penalty_out: (appears here but calculated in general_least_squares_error)
 * SSE: matrix (column vector for each strain) that represents the sum of squares error 
-* penalty_out: number that contains the penalty value based on this equation:(wts'*wts + (b-bp)'*(b-bp) + sum(proratep(:))^2)/length(theta)  
+* penalty_out: number that contains the penalty value based on the equation
+  * (wts'*wts + (b-bp)'*(b-bp) + sum(proratep(:))^2)/length(theta)  
 * wts: column vector whose size shows how many edges there are 
 * no_inputs: currently unknown
