@@ -1,2 +1,2 @@
-![](https://raw.githubusercontent.com/kdahlquist/GRNmap/master/documents/GRNmap%20Activity%20Diagram.jpg)
-For a better image click on the [link](https://raw.githubusercontent.com/kdahlquist/GRNmap/master/documents/GRNmap%20Activity%20Diagram.jpg).
+![](https://github.com/kdahlquist/GRNmap/blob/beta/documents/Updated%20GRNmap%20Activity%20Diagram%20SURP%202015.jpg)
+For a better image click on the [link](https://raw.githubusercontent.com/kdahlquist/GRNmap/beta/documents/Updated%20GRNmap%20Activity%20Diagram%20SURP%202015.jpg).
