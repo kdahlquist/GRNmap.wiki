@@ -1,0 +1,13 @@
+# Select cmd.exe from the start menu. 
+# Once the window appears, type in <code>matlab -automation</code>, which will launch a MATLAB command window. 
+# Once the MATLAB dialogue box opens up press Control Alt Delete. 
+# Select "Start Task Manager."
+# When "Windows Task Manager" appears go to the "Processes" tab. 
+# Find and right click on "MATLAB.exe" and select "Set affinity."  Deselect all processors except for the one processor (CPU #) you would like MATLAB to run on and press "OK." 
+# Navigate back to the "MATLAB Command Window" and direct it to the folder that contains the GRNmodel.m file by copying the navigation <code>cd C:\Users\Student\Desktop\GRNmap-beta\matlab</code> and pressing enter. 
+#* The navigation can be found by opening the folder that contains the GRNmodel.m file in Windows Explorer. At the top of the dialogue box there will be a yellow folder that has the name of the folders and subfolders which led to file. Click the yellow folder and the navigation will be highlighted in blue, which you can then copy. 
+# Type in <code>GRNmodel</code> and press enter. 
+# It will then ask you to select an input sheet. 
+# Once the input sheet has been selected, MATLAB will start running and the optimization_diagnostic window will appear (named "Figure 1"). 
+# Repeat steps 2-10 for each run, selecting a different CPU number each time. Make sure to note which input is running on which processor. 
+#* If all of the input sheets are in the same folder, the optimization_diagnostic and the plots of the genes will overwrite. To avoid this problem, make a new folder on the desktop for each input sheet. The MATLAB outputs will save in this folder and you will eliminate the danger of any files being overwritten. 
