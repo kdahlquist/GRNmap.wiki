@@ -1,0 +1,3 @@
+## optimization_parameters
+
+Everything from alpha to MaxFunEval must be left alone. Everything else must be changed to snake case. time must be changed into expression_time_points and simtimes must be changed to sim_time_points. Both systematic names and standard names must be deleted and replaced with an id column. degradation_rates and production_rates must be singular in the column name, but plural in the sheet name. threshold_b must be a column in threshold_b. Columns must be changed to regulators and rows must be changed to targets. 
