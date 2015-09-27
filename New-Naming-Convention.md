@@ -7,3 +7,4 @@ The following modifications must be implemented:
 * `degradation_rates` and `production_rates` must be singular in the column name, but plural in the sheet name. 
 * `threshold_b` must be a column in threshold_b sheet. 
 * Columns must be changed to regulators and rows must be changed to targets. 
+* `Sigmoid` should be changed to `Model`. For it to work correctly, `Model` must be "Sigmoid" or "MM". 
