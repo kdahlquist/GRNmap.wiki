@@ -19,9 +19,9 @@ If estimateParams = 1 in the optimization_parameters sheet in the input workbook
 This worksheet contains some diagnostic information about the estimation that can be used to evaluate the performance of the model.  The following information is presented.
 * Top block
 ** LSE: the value of the overall least squares error for the estimation
-** Penalty: 
-** min LSE: the value of the minimum least squares error for the estimation that could be achieved given this particular set of expression data
-** iteration count: the count of the total number of iterations through the optimization algorithm when the program finished
+** Penalty: the value of the sum of squares of all parameters being estimated
+** min LSE: the value of the minimum least squares error possible for the estimation that could be achieved given this particular set of expression data. This value is obtained from the variance of the flask data for each time and for each gene
+** iteration count: the count of the total number times the least squares function is evaluated by the optimization algorithm at the termination of the program
 * The bottom block of data has gene-specific information. 
 ** The left column, entitled "Gene", lists the StandardNames of the genes in the regulatory network, in the order they appear in the other worksheets.  
-** Each column to the right is entitled "STRAIN SSE", where the word STRAIN is replaced by the strain designation from the optimization_parameters sheet in the input workbook, for example "wt SSE".  The SSE value is the sum of squares of error comparing the simulated expression data found in that particular strain's STRAIN_log2_optimized_expression sheet to the experimental data found in the corresponding STRAIN_log2_expression sheet.  The SSE gives an indication of how well the model fits each individual gene's data, whereas the LSE value in the top block indicates the overall peformance of the model across all the genes.
+** Each column to the right is entitled "STRAIN SSE", where the word STRAIN is replaced by the strain designation from the optimization_parameters sheet in the input workbook, for example "wt SSE".  The SSE value is the mean square error comparing the simulated expression data found in that particular strain's STRAIN_log2_optimized_expression sheet to the experimental data found in the corresponding STRAIN_log2_expression sheet.  The SSE gives an indication of how well the model fits each individual gene's data, whereas the LSE value in the top block indicates the overall performance of the model across all the genes.
