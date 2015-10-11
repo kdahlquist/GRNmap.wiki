@@ -9,8 +9,7 @@ This sheet contains degradation rates for all genes in the network, which are pr
 == Expression Data Sheets for Individual Yeast Strains ==
 
 Expression data can be provided for either a single strain or multiple strains of yeast (for example, the wild type strain and a transcription factor deletion strain). Each strain will have its own sheet in the workbook. Each sheet should be given a unique name that follows the convention "STRAIN_log2_expression", where the word "STRAIN" is replaced by the strain designation, which will appear in the optimization_diagnostics sheet.  The sheet should have the following columns in this order:
-# "SystematicName": list of all Systematic Names of the genes in the network.  The Sytematic Name refers to the gene ID from the [http://www.yeastgenome.org Saccharomyces Genome Database (SGD)], for example, YLR131C.
-# "StandardName": The Standard Names of all genes the genes in the network, corresponding to the Systematic Names above, for example, ACE2. The genes should be listed in the same order in all the sheets in the Excel workbook.
+# "id": list of all genes. The genes should be listed in the same order in all the sheets in the Excel workbook.
 # The next series of columns should contain the expression data for each gene at a given timepoint given as log2 ratios (log2 fold changes).  The column header should be the time at which the data were collected, without any units.  For example, the 15 minute timepoint would have a column header "15" and the 30 minute timepoint would have the column header "30".  GRNmap supports replicate data for each of the timepoints.  Replicate data for the same timepoint should be in columns immediately next to each other and have the same column headers.  For example, three replicates of the 15 minute timepoint would have "15", "15", "15" as the column headers.
 # If data are provided for multiple strains, each strain should have data for the same timepoints.
 
@@ -68,4 +67,4 @@ The optimization_parameters sheet should have the following:
 
 == threshold_b sheet ==
 
-These are the initial guesses for the estimation of the ''threshold_b'' parameters.  There should be two columns.  The left-most column should contain the header "StandardName" and list the standard names for the genes in the model in the same order as in the other sheets.  The second column should contain the initial guesses, typically all 0.
+These are the initial guesses for the estimation of the ''threshold_b'' parameters.  There should be two columns.  The left-most column should contain the header "id" and list the standard names for the genes in the model in the same order as in the other sheets.  The second column should contain the initial guesses, typically all 0.
