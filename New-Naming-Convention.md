@@ -1,3 +1,7 @@
+## production_rates sheet
+* Both SystematicName and StandardName columns must be deleted and replaced with an id column. 
+* `production_rate` must be singular in the column name, but plural in the sheet name, i.e `production_rates`. 
+
 ## optimization_parameters
 
 The following modifications must be implemented:
