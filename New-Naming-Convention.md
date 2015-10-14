@@ -1,6 +1,10 @@
 ## production_rates sheet
-* Both SystematicName and StandardName columns must be deleted and replaced with an id column. 
+* Both SystematicName and StandardName columns must be deleted and replaced with a single id column. 
 * `production_rate` must be singular in the column name, but plural in the sheet name, i.e `production_rates`. 
+
+## degradation_rates sheet
+* Both SystematicName and StandardName columns must be deleted and replaced with a single id column. 
+* `degradation_rate` must be singular in the column name, but plural in the sheet name, i.e `degradation_rates`. 
 
 ## optimization_parameters
 
