@@ -1,4 +1,4 @@
-Modeling the dynamics of a 21-gene, 50-edge gene regulatory network controlling the transcriptional response to cold shock in ''Saccharomyces cerevisiae'' using GRNmap
+Modeling the dynamics of a 21-gene, 50-edge gene regulatory network controlling the transcriptional response to cold shock in _Saccharomyces cerevisiae_ using GRNmap
 
 K. Grace Johnson, Natalie E. Williams, Kam D. Dahlquist, Ben G. Fitzpatrick
 
