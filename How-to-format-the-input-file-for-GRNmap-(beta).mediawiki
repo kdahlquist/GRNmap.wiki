@@ -56,14 +56,14 @@ The optimization_parameters sheet should have the following:
 * TolFun: How different two least squares evaluations should be before the program determines that it is not making any improvement
 * MaxFunEval: maximum number of times the program will evaluate the least squares cost
 * TolX:  How close successive least squares cost evaluations should be before the program determines that it is not making any improvement.
-* Model: = Sigmoid (case-insensitive) if sigmoidal model, =MM (case-insensitive) if Michaelis-Menten model
+* production_function: = Sigmoid (case-insensitive) if sigmoidal model, =MM (case-insensitive) if Michaelis-Menten model
+* L_curve: =0 if an L-curve analysis should NOT be run or =1 if an L-curve analysis SHOULD be run.  The L-curve analysis will automatically run sequential rounds of estimation for an array of fixed alpha values (0.8, 0.5, 0.2, 0.1,0.08, 0.05,0.02,0.01, 0.008, 0.005, 0.002, 0.001, 0.0008, 0.0005, 0.0002, and 0.0001).  GRNmap makes a copy of the user's selected input workbook and changes alpha to the first alpha in the list.  The estimation runs and the resulting parameter values are used as the initial guesses for the  next round of estimation with the next alpha value.  This process repeats until all alpha values have been run.  New input and output workbooks are generated for each alpha value, although currently, the graphs are only saved for the last run.
 * estimate_params =1 if want to estimate parameters and =0 if the user wants to do just one forward run
 * make_graphs =1 to output graphs; =0 to not output graphs
 * fix_P =1 if the user does not want to estimate the production rate, ''P'', parameter, just use the initial guess and never change; =0 to estimate
 * fix_b =1 if the user does not want to estimate the ''b'' parameter, just use the initial guess and never change; =0 to estimate
 * expression_timepoints: A row containing a list of the time points when the data was collected experimentally.  Should correspond to the timepoint column headers in the STRAIN_log2_expression sheets.
-* Strain: A row containing a list of all of the strains for which there is expression data in the workbook.  Should correspond to the "STRAIN" portion of the names of the STRAIN_log2_expression sheets for each strain.
-* Deletion: Gives the index of the gene in the network sheet that has been deleted in each strain listed above. For example, if data has been provided for the CIN5 deletion strain, then give the index number from the network sheet corresponding to CIN5, counting from the first gene in the list.  For the wild type strain, use "0".
+* Strain: A row containing a list of all of the strains for which there is expression data in the workbook.  Should correspond to the "STRAIN" portion of the names of the STRAIN_log2_expression sheets for each strain.  Note that GRNmap will run the model for the wild type network (all genes present in the network) and for networks where the gene deleted from the designated STRAIN has been deleted from the network. 
 * simulation_timepoints: A row containing a list of the time points at which to evaluate the differential equations to generate the simulated data.  This does not need to correspond to the actual measurement times, but should be in the same units (e.g. minutes).
 
 == threshold_b sheet ==
