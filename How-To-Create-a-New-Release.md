@@ -26,7 +26,7 @@ Once we have created a version of the software that we are ready to release, we 
     v1.4
     v1.6
     ```
-3. Now that we have the tag we're almost ready for the release. Use MATLAB to create an executable of the code. Remember, we never commit this executable. Rather, we commit the different versions of the MATLAB code from which we can compile the executable.
+3. Now that we have the tag we're almost ready for the release. Use MATLAB to [create an executable of the code](https://github.com/kdahlquist/GRNmap/wiki/How-To-Create-a-New-Executable-for-GRNmap-using-MATLAB-Compiler). Remember, we never commit this executable. Rather, we commit the different versions of the MATLAB code from which we can compile the executable.
 
 4. Take the executable, the most recent version of the [MATLAB Runtime Compiler library](http://www.mathworks.com/products/compiler/mcr/), and any other files we want to include in the release and put them in a zip file. Here are instructions for zipping files in [Windows](http://windows.microsoft.com/en-us/windows-8/zip-unzip-files) and [Mac](http://support.apple.com/kb/ph4048). 
 
