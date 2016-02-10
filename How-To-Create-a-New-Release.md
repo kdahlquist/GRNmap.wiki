@@ -28,7 +28,11 @@ Once we have created a version of the software that we are ready to release, we 
     ```
 3. Now that we have the tag we're almost ready for the release. Use MATLAB to [create an executable of the code](https://github.com/kdahlquist/GRNmap/wiki/How-To-Create-a-New-Executable-for-GRNmap-using-MATLAB-Compiler). Remember, we never commit this executable. Rather, we commit the different versions of the MATLAB code from which we can compile the executable.
 
-4. Take the executable, the most recent version of the [MATLAB Runtime Compiler library](http://www.mathworks.com/products/compiler/mcr/), and any other files we want to include in the release and put them in a zip file. Here are instructions for zipping files in [Windows](http://windows.microsoft.com/en-us/windows-8/zip-unzip-files) and [Mac](http://support.apple.com/kb/ph4048). 
+4. Take the executable, the most recent version of the [MATLAB Runtime Compiler library](http://www.mathworks.com/products/compiler/mcr/), and any other files we want to include in the release and put them in a zip file. Here are instructions for zipping files in [Windows](http://windows.microsoft.com/en-us/windows-8/zip-unzip-files) and [Mac](http://support.apple.com/kb/ph4048). At minimum, we require the following files: 
+    * GRNmap.exe
+    * MyAppInstaller_mcr.exe
+    * readme.txt
+    * splash.png
 
 5. Once we have the zip file, go to the GRNmap repository and go to the release sections. It should be in the ribbon close to the top of the page. Once you're in the Release Page, click on the "Draft a new release" button. Here, choose the tag we've just created in the master branch. The tag version should say something like vx.x@Target:master. Input the title and the description of the new version. Upload the zip file containing the executable into the section that says "Attach binaries by dropping them here or selecting them."
 
