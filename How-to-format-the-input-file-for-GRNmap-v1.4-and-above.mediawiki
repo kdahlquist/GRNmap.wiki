@@ -68,4 +68,4 @@ The optimization_parameters sheet should have the following:
 
 == threshold_b sheet ==
 
-These are the initial guesses for the estimation of the ''threshold_b'' parameters.  There should be two columns.  The left-most column should contain the header "id" and list the standard names for the genes in the model in the same order as in the other sheets.  The second column should contain the initial guesses, typically all 0.
+These are the initial guesses for the estimation of the ''threshold_b'' parameters.  There should be two columns.  The left-most column should contain the header "id" and list the standard names for the genes in the model in the same order as in the other sheets.  The second column should have the header "threshold_b" and should contain the initial guesses, typically all 0.
