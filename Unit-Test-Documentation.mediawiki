@@ -1,0 +1,32 @@
+__NOTOC__
+== Reading Input Sheets ==
+
+==== Recognizing Deleted Strains ====
+====== General Overview ======
+Testing to ensure that GRNmap recognizes genes in input file and excel sheet regardless of case.
+====== Tested Cases ======
+*Test to ensure that GRNmap can recognize gene names on input sheet that are fully uppercase
+*Test to ensure that GRNmap can recognize gene names on input sheet that are fully lowercase
+*Test to ensure that GRNmap can recognize gene names on input sheet that are mixed uppercase & lowercase
+*Test to ensure that GRNmap can recognize gene names on excel sheet that are fully uppercase
+*Test to ensure that GRNmap can recognize gene names on excel sheet that are fully lowercase
+*Test to ensure that GRNmap can recognize gene names on excel sheet that are mixed uppercase & lowercase
+*Test to ensure that GRNmap ignores leading and trailing whitespace in gene names
+*Test to ensure that a previous parameter in the worksheet, Deletion, is ignored
+
+==== Sixteen ====
+====== General Overview ======
+Testing to ensure that GRNmap recognizes genes in input file and excel sheet regardless of case.
+====== Tested Cases ======
+*Test to ensure that all necessary worksheets are in the workbooks
+*Test if "production_function" parameter is either "MM" (michaelis-menten) or "Sigmoid" (case-insensitive).
+*Test if "production_function" parameter is not a number (redundant)
+*Test if "production_function" parameter is read and is a property of GRNstruct
+*Test if "simulation_timepoints" parameter is read and is a property of GRNstruct
+*Test if "expression_timepoints" parameter is read and is a property of GRNstruct
+*Test if "make_graphs" parameter is read and is a property of GRNstruct
+*Test if "estimate_params" parameter is read and is a property of GRNstruct
+*Test if "L_curve" parameter is read and is a property of GRNstruct
+*Test if "L_curve" parameter is equal to 0 or 1
+*Test if "Deletion" parameter does not exist in optimization_parameters worksheet
+
