@@ -145,7 +145,7 @@ This file has the following parameters:
 * fix_P = 0
 
 == L-Curve Tests == 
-=== Check that the Output Sheets of Workbook i are the Inputs of Workbook i+1
+=== Check that the Output Sheets of Workbook i are the Inputs of Workbook i+1 ===
 ==== General Overview ====
 Since there are multiple alpha values that need to be run in succession, GRNmap has to update the next input file that it is going to use with the data from the output file that it produced from the previous input sheet. In other words, the output of a file with the name "4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_test1_1_output.xlsx" should pass its worksheets to a new Excel file that will be called "4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_test1_2.xlsx". 
 
