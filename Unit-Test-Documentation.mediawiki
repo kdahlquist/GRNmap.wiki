@@ -16,10 +16,10 @@ Testing to ensure that GRNmap recognizes genes in input file and excel sheet reg
 
 ==== Sixteen ====
 ====== General Overview ======
-Testing to ensure that GRNmap recognizes genes in input file and excel sheet regardless of case.
+Testing to ensure that the input sheet is formatted correctly.
 ====== Tested Cases ======
-*Test to ensure that all necessary worksheets are in the workbooks
-*Test if "production_function" parameter is either "MM" (michaelis-menten) or "Sigmoid" (case-insensitive).
+*Test to ensure that all necessary worksheets (production_rates, degradation_rates, wt_log2_expression, dcin5_log2_expression, network,network_weights, optimization_parameters, threshold_b, wt_log2_optimized_expression, optimized_production_rates, optimized_threshold_b, network_optimized_weights) are in the workbooks
+*Test if "production_function" parameter is either "MM" (michaelis-menten) or "Sigmoid" (case-insensitive)
 *Test if "production_function" parameter is not a number (redundant)
 *Test if "production_function" parameter is read and is a property of GRNstruct
 *Test if "simulation_timepoints" parameter is read and is a property of GRNstruct
