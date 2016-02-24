@@ -51,10 +51,10 @@ We use the same file that gave us problems in the past and count the number of t
 
 * /test_files/perturbation_tests/to_be_reformatted/math_L-curve/4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_test1.xlsx 
 
-==== Sixteen ====
-====== General Overview ======
+=== Sixteen Tests ===
+==== General Overview ====
 Testing to ensure that the input sheet is formatted correctly.
-====== Tested Cases ======
+===== Tested Cases =====
 *Test to ensure that all necessary worksheets (production_rates, degradation_rates, wt_log2_expression, dcin5_log2_expression, network,network_weights, optimization_parameters, threshold_b, wt_log2_optimized_expression, optimized_production_rates, optimized_threshold_b, network_optimized_weights) are in the workbooks
 *Test if "production_function" parameter is either "MM" (michaelis-menten) or "Sigmoid" (case-insensitive)
 *Test if "production_function" parameter is not a number (redundant)
