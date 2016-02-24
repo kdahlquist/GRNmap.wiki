@@ -8,28 +8,28 @@ Users provide GRNmap with a list of strain names. Given an expression data sheet
 ====== Case Sensitivity ======
 These tests ensure that the strain names are not case sensitive. Strain names can have completely different cases in the optimization_parameter sheet and the expression sheets and GRNmap will still recognize the correct gene/transcription factor to remove. 
 
-A strain name can be in upper case, lower case, or mixed case. Each of the following tests describes a particular combination of strain names in the input workbook. For example, in the Excel workbook 'strain_names_mixed_case_in_optim_upper_case_in_expression_test_sheet.xlsx', the names of the strains will be in mixed case while the names in the expression sheets will be in upper case. 
+A strain name can be in upper case, lower case, or mixed case. Each of the following tests describes a particular combination of strain names in the input workbook. For example, in the Excel workbook strain_names_mixed_case_in_optim_upper_case_in_expression_test_sheet.xlsx, the names of the strains will be in mixed case while the names in the expression sheets will be in upper case. 
 
-* 'strain_names_lower_case_in_optim_lower_case_in_expression_test_sheet.xlsx'
-* 'strain_names_lower_case_in_optim_mixed_case_in_expression_test_sheet.xlsx'
-* 'strain_names_lower_case_in_optim_upper_case_in_expression_test_sheet.xlsx'
-* 'strain_names_mixed_case_in_optim_lower_case_in_expression_test_sheet.xlsx'
-* 'strain_names_mixed_case_in_optim_mixed_case_in_expression_test_sheet.xlsx'
-* 'strain_names_mixed_case_in_optim_upper_case_in_expression_test_sheet.xlsx'
-* 'strain_names_upper_case_in_optim_lower_case_in_expression_test_sheet.xlsx'
-* 'strain_names_upper_case_in_optim_mixed_case_in_expression_test_sheet.xlsx'
-* 'strain_names_upper_case_in_optim_upper_case_in_expression_test_sheet.xlsx'
+* strain_names_lower_case_in_optim_lower_case_in_expression_test_sheet.xlsx
+* strain_names_lower_case_in_optim_mixed_case_in_expression_test_sheet.xlsx
+* strain_names_lower_case_in_optim_upper_case_in_expression_test_sheet.xlsx
+* strain_names_mixed_case_in_optim_lower_case_in_expression_test_sheet.xlsx
+* strain_names_mixed_case_in_optim_mixed_case_in_expression_test_sheet.xlsx
+* strain_names_mixed_case_in_optim_upper_case_in_expression_test_sheet.xlsx
+* strain_names_upper_case_in_optim_lower_case_in_expression_test_sheet.xlsx
+* strain_names_upper_case_in_optim_mixed_case_in_expression_test_sheet.xlsx
+* strain_names_upper_case_in_optim_upper_case_in_expression_test_sheet.xlsx
 
 
 ====== Ignoring Leading and Trailing Whitespace ======
 GRNmap ignores leading and trailing whitespace. Even if a user accidentally adds a space after a gene name, GRNmap will still recognize the gene name. The following file is used to test for this behavior.
 
-* 'white_space_test_sheet.xlsx'
+* white_space_test_sheet.xlsx
 
 ====== Ignoring Deletion Parameter ======
 GRNmap used to require that users specify the row of the deleted gene/transcription factor in a parameter in the optimization_parameter called Deletion. We want to ensure that if the Deletion parameter GRNmap will ignore it. We use the following file to test for this behavior.
 
-* 'deletion_parameter_ignored_test_sheet.xlsx'
+* deletion_parameter_ignored_test_sheet.xlsx
 
 ==== Sixteen ====
 ====== General Overview ======
