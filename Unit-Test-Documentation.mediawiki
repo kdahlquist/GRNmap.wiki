@@ -44,6 +44,20 @@ We have created a test file where the parameters are set so that GRNmap performs
 === Reading in Parameters ===
 ==== General Overview ====
 
+=======
+
+=== Formatting Errors in Excel ===
+==== General Overview ====
+GRNmap keeps tracks of all the replicates for a specific timestamp. One of the sheets in Excel displayed a timestamp as 12 but stored it internally as 12.000000002. This would caused a bug where the replicate stored as 12.000000002 was ignored. This test is used to verify that the Excel sheet is formatted correctly. 
+
+===== Tested Cases =====
+We use the same file that gave us problems in the past and count the number of timestamps that GRNmap recognizes. Unfortunately this test only verifies that ''this'' particular test sheet is formatted correctly. The following file is used to verify this behavior:
+
+* /test_files/perturbation_tests/to_be_reformatted/math_L-curve/4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_test1.xlsx 
+
+=== Sixteen Tests ===
+==== General Overview ====
+Testing to ensure that the input sheet is formatted correctly.
 ===== Tested Cases =====
 *Test to ensure that all necessary worksheets (production_rates, degradation_rates, wt_log2_expression, dcin5_log2_expression, network,network_weights, optimization_parameters, threshold_b, wt_log2_optimized_expression, optimized_production_rates, optimized_threshold_b, network_optimized_weights) are in the workbooks
 * Test if "production_function" parameter is either "MM" (michaelis-menten) or "Sigmoid" (case-insensitive)
