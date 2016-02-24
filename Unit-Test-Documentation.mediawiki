@@ -122,4 +122,39 @@ If the number of iterations goes over 100, we expect GRNmap to save the "optimiz
 ==== General Overview ====
 Based on user-specified optimization parameters, GRNmap will produce the necessary output worksheets:
 * If fix_b = 0 and fix_P = 0, then the expected output workbook should include an "optimized_threshold_b" and "optimized_production_rates" worksheets.
+===== Tested Cases =====
+
+=== Verifying that the Optimization Diagnostic is Correct ===
+==== General Overview ====
+This test verifies that GRNmap outputs the expected optimization diagnostic sheet. This test checks both numeric values and strings.
+===== Tested Cases ===== 
+
+=== Verifying that the Optimized Weights are Correct ===
+==== General Overview ====
+This test verifies that GRNmap outputs the expected optimized weights. This test checks both numeric values and strings in the output sheet.
+===== Tested Cases ===== 
+
+=== Verifying that the Production Rates are Correct ===
+==== General Overview ====
+This test verifies that GRNmap outputs the expected optimized production rates. This test checks both numeric values and strings in the output sheet.
+===== Tested Cases ===== 
+
+=== Verifying that the Production Rates are Ouputted ===
+==== General Overview ====
+This test verifies that GRNmap outputs the optimized production rates.
+===== Tested Cases ===== 
+
+=== Verifying that the Thresholds are Correct ===
+==== General Overview ====
+This test verifies that GRNmap outputs the expected optimized threshold rates. This test checks both numeric values and strings in the output sheet.
+===== Tested Cases ===== 
+
+=== Verifying that the Thresholds are Outputted ===
+==== General Overview ====
+This test verifies that GRNmap outputs the optimized threshold rates.
+===== Tested Cases ===== 
+
+=== Verifying that the .mat file If Only Forward Simulation ===
+==== General Overview ====
+This test verifies that GRNmap outputs a .mat file even if it is not estimating the parameters. This test checks both numeric values and strings in the output sheet.
 ===== Tested Cases ===== 
