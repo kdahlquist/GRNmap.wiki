@@ -3,7 +3,9 @@
 === Recognizing Deleted Strains ===
 ==== General Overview ====
 Users provide GRNmap with a list of strain names. Given an expression data sheet for a specific strain, GRNmap is able to automatically detect which gene/transcription factor has been deleted and automatically ignore the row for that gene/transcription factor if it is present. 
+
 ===== Tested Cases =====
+All the test files for these tests are found in test_files/deletion_tests/
 
 ====== Case Sensitivity ======
 These tests ensure that the strain names are not case sensitive. Strain names can have completely different cases in the optimization_parameter sheet and the expression sheets and GRNmap will still recognize the correct gene/transcription factor to remove. 
@@ -31,6 +33,15 @@ GRNmap used to require that users specify the row of the deleted gene/transcript
 
 * deletion_parameter_ignored_test_sheet.xlsx
 
+=== Creating The Optimization Diagnostic ===
+==== General Overview ====
+GRNmap iteratively estimates the parameters of the model. This can take a very long time. Every 100 iterations, GRNmap produces a figure with information about the estimated parameters as feedback to let the user know that GRNmap is doing the estimation. However, if estimating the parameters requires less than 100 iterations, this figure was never created.
+
+===== Tested Cases =====
+We have created a test file where the parameters are set so that GRNmap performs less than 100 iterations to estimate the parameters of the model. After running the estimation part of the code, it checks to see if the optimization diagnostic figure was created in the local directory. We use the following file
+
+* /test_files/optimzation_diagnostic_test/optimization_diagnostic_under_100_iterations_test.xlsx
+ 
 ==== Sixteen ====
 ====== General Overview ======
 Testing to ensure that the input sheet is formatted correctly.
