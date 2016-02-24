@@ -1,11 +1,16 @@
 __NOTOC__
 == Reading Input Sheets ==
 
-==== Recognizing Deleted Strains ====
-====== General Overview ======
-Testing to ensure that GRNmap recognizes genes in input file and excel sheet regardless of case.
-====== Tested Cases ======
+=== Recognizing Deleted Strains ===
+==== General Overview ====
+Users provide GRNmap with a list of strain names. Given an expression data sheet for a specific strain, GRNmap is able to automatically detect which gene/transcription factor has been deleted and automatically ignore the row for that gene/transcription factor if it is present. 
+===== Tested Cases =====
+
+====== Case Sensitivity ======
+These tests ensure that the strain names are not case sensitive. Strain names can have completely different cases in the optimization_parameter sheet and the expression sheets and GRNmap will still recognize the correct gene/transcription factor to remove.
+
 *Test to ensure that GRNmap can recognize gene names on input sheet that are fully uppercase
+** ''
 *Test to ensure that GRNmap can recognize gene names on input sheet that are fully lowercase
 *Test to ensure that GRNmap can recognize gene names on input sheet that are mixed uppercase & lowercase
 *Test to ensure that GRNmap can recognize gene names on excel sheet that are fully uppercase
@@ -14,6 +19,10 @@ Testing to ensure that GRNmap recognizes genes in input file and excel sheet reg
 *Test to ensure that GRNmap ignores leading and trailing whitespace in gene names
 *Test to ensure that a previous parameter in the worksheet, Deletion, is ignored
 
+====== Ignoring Leading and Trailing Whitespace ======
+There's a test for this.
+
+====== Ignoring Previous Parameter Which Specified The Row of the Gene to Delete ======
 ==== Sixteen ====
 ====== General Overview ======
 Testing to ensure that the input sheet is formatted correctly.
