@@ -68,60 +68,47 @@ Testing to ensure that the input sheet is formatted correctly.
 
 == Verifying Output Sheets ==
 === Check that Original Input Worksheets are Copied Over to the Output ===
-==== General Overview ====
 Verify that the original data worksheets (e.g., production_rates, degradation_rates, etc.) are copied to the output workbook.
 
 === Check Sigma Values ===
-==== General Overview ====
 Verify that the standard deviations are calculated correctly and the corresponding output sigma worksheet is produced.
 
 === Check Simulation Timepoints in Optimization Parameters is Used for the Optimized log2 Expressions  ===
-==== General Overview ====
 Check that the correct set of timepoints that the user specifies in the optimization parameters worksheet as "simulation_timepoints" is exactly what is used for the forward simulation.
 
 === Check that Gene Expression Graphs Exist ===
-==== General Overview ====
 GRNmap will save the figures generated for each run if the user enters make_graphs = 1 in the optimization_parameters worksheet.
 
 === Check Optimization Diagnostic Figure ===
-==== General Overview ====
 If the number of iterations goes over 100, we expect GRNmap to save the "optimization_diagnostics" figure.
 
 === Check Sheets Produced Only When Intended ===
-==== General Overview ====
 Based on user-specified optimization parameters, GRNmap will produce the necessary output worksheets:
 * If fix_b = 0 and fix_P = 0, then the expected output workbook should include an "optimized_threshold_b" and "optimized_production_rates" worksheets.
 
 === Verifying that the Optimization Diagnostic is Correct ===
-==== General Overview ====
 This test verifies that GRNmap outputs the expected optimization diagnostic sheet. This test checks both numeric values and strings.
 
 === Verifying that the Optimized Weights are Correct ===
-==== General Overview ====
 This test verifies that GRNmap outputs the expected optimized weights. This test checks both numeric values and strings in the output sheet.
 
 === Verifying that the Production Rates are Correct ===
-==== General Overview ====
 This test verifies that GRNmap outputs the expected optimized production rates. This test checks both numeric values and strings in the output sheet.
 
 === Verifying that the Production Rates are Ouputted ===
-==== General Overview ====
 This test verifies that GRNmap outputs the optimized production rates.
 
 === Verifying that the Thresholds are Correct ===
-==== General Overview ====
 This test verifies that GRNmap outputs the expected optimized threshold rates. This test checks both numeric values and strings in the output sheet.
 
 === Verifying that the Thresholds are Outputted ===
-==== General Overview ====
 This test verifies that GRNmap outputs the optimized threshold rates.
 
 === Verifying that the .mat file If Only Forward Simulation ===
-==== General Overview ====
 This test verifies that GRNmap outputs a .mat file even if it is not estimating the parameters. This test checks both numeric values and strings in the output sheet.
 
 ===== Tested Cases ===== 
-These tests are run on the Excel files on the "sixteen_tests" directory which has the following output sheets:
+These tests are run on the Excel files on the "/test_files/sixteen_tests/" directory which has the following output sheets:
 * 4-genes_6-edges_artificial-data_MM_estimation_fixP-0_graph_output.xlsx
 * 4-genes_6-edges_artificial-data_MM_estimation_fixP-0_no-graph_output.xlsx
 * 4-genes_6-edges_artificial-data_MM_estimation_fixP-1_graph_output.xlsx
@@ -138,3 +125,42 @@ These tests are run on the Excel files on the "sixteen_tests" directory which ha
 * 4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_output.xlsx
 * 4-genes_6-edges_artificial-data_Sigmoidal_forward_graph_output.xlsx
 * 4-genes_6-edges_artificial-data_Sigmoidal_forward_no-graph_output.xlsx
+
+== MSE Tests ==
+This test checks if the output MSE in the optimization_diagnostics worksheet matches with the MSE that we manually calculated through Excel.  
+==== General Overview ====
+Since we only care about the last MSE calculated, we take the value in the GRNstruct.GRNOutput.lse_out and compare it with our own calculation for the MSE:
+<Insert formula/steps here>
+
+===== Tested Cases =====
+In the directory "test_files/MSE_tests/", we use the following workbook: 
+* dHAP4_15_gene_network_deletion_added_input_KD_20160126.xlsx
+
+This file has the following parameters:
+* production_function = Sigmoid
+* L_curve = 0
+* estimate_params = 1
+* make_graphs = 1
+* fix_b = 0
+* fix_P = 0
+
+== L-Curve Tests == 
+=== Check that the Output Sheets of Workbook i are the Inputs of Workbook i+1
+==== General Overview ====
+Since there are multiple alpha values that need to be run in succession, GRNmap has to update the next input file that it is going to use with the data from the output file that it produced from the previous input sheet. In other words, the output of a file with the name "4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_test1_1_output.xlsx" should pass its worksheets to a new Excel file that will be called "4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_test1_2.xlsx". 
+
+===== Tested Cases =====
+Using the file
+* test_files\perturbation_tests\math_post_L-curve_corrected\4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_test1_LCurve.xlsx
+to start the L-curve calculations, the transfer from input sheet to output sheet is tested for the following worksheets:
+* optimized_production_rates --> production_rates
+* optimized_threshold_b --> threshold_b
+* network_optimized_weights --> network_weights
+
+=== Verify that Successive Numbers Appended to Graphs ===
+==== General Overview ====
+Each alpha value used in the L-curve analysis produces a set of outputs, including an output workbook, a .mat file, and figures. This test checks if all the correct output files are correct for a given alpha.
+
+===== Tested Cases =====
+The following file is located in the "test_files\perturbation_tests\math_post_L-curve_corrected\" directory:
+* 4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_test1_LCurve_make_graphs.xlsx
