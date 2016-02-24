@@ -42,10 +42,10 @@ We have created a test file where the parameters are set so that GRNmap performs
 
 * /test_files/optimzation_diagnostic_test/optimization_diagnostic_under_100_iterations_test.xlsx
 
-==== Sixteen ====
-====== General Overview ======
+=== Sixteen Tests ===
+==== General Overview ====
 Testing to ensure that the input sheet is formatted correctly.
-====== Tested Cases ======
+===== Tested Cases =====
 *Test to ensure that all necessary worksheets (production_rates, degradation_rates, wt_log2_expression, dcin5_log2_expression, network,network_weights, optimization_parameters, threshold_b, wt_log2_optimized_expression, optimized_production_rates, optimized_threshold_b, network_optimized_weights) are in the workbooks
 *Test if "production_function" parameter is either "MM" (michaelis-menten) or "Sigmoid" (case-insensitive)
 *Test if "production_function" parameter is not a number (redundant)
