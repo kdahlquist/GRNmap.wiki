@@ -22,7 +22,6 @@ A strain name can be in upper case, lower case, or mixed case. Each of the follo
 * strain_names_upper_case_in_optim_mixed_case_in_expression_test_sheet.xlsx
 * strain_names_upper_case_in_optim_upper_case_in_expression_test_sheet.xlsx
 
-
 ====== Ignoring Leading and Trailing Whitespace ======
 GRNmap ignores leading and trailing whitespace. Even if a user accidentally adds a space after a gene name, GRNmap will still recognize the gene name. The following file is used to test for this behavior.
 
@@ -42,18 +41,71 @@ We have created a test file where the parameters are set so that GRNmap performs
 
 * /test_files/optimzation_diagnostic_test/optimization_diagnostic_under_100_iterations_test.xlsx
  
-==== Sixteen ====
-====== General Overview ======
-Testing to ensure that the input sheet is formatted correctly.
-====== Tested Cases ======
+=== Reading in Parameters ===
+==== General Overview ====
+
+===== Tested Cases =====
 *Test to ensure that all necessary worksheets (production_rates, degradation_rates, wt_log2_expression, dcin5_log2_expression, network,network_weights, optimization_parameters, threshold_b, wt_log2_optimized_expression, optimized_production_rates, optimized_threshold_b, network_optimized_weights) are in the workbooks
-*Test if "production_function" parameter is either "MM" (michaelis-menten) or "Sigmoid" (case-insensitive)
-*Test if "production_function" parameter is not a number (redundant)
-*Test if "production_function" parameter is read and is a property of GRNstruct
-*Test if "simulation_timepoints" parameter is read and is a property of GRNstruct
-*Test if "expression_timepoints" parameter is read and is a property of GRNstruct
-*Test if "make_graphs" parameter is read and is a property of GRNstruct
-*Test if "estimate_params" parameter is read and is a property of GRNstruct
-*Test if "L_curve" parameter is read and is a property of GRNstruct
-*Test if "L_curve" parameter is equal to 0 or 1
-*Test if "Deletion" parameter does not exist in optimization_parameters worksheet
+* Test if "production_function" parameter is either "MM" (michaelis-menten) or "Sigmoid" (case-insensitive)
+* Test if "production_function" parameter is not a number (redundant)
+* Test if "production_function" parameter is read and is a property of GRNstruct
+* Test if "simulation_timepoints" parameter is read and is a property of GRNstruct
+* Test if "expression_timepoints" parameter is read and is a property of GRNstruct
+* Test if "make_graphs" parameter is read and is a property of GRNstruct
+* Test if "estimate_params" parameter is read and is a property of GRNstruct
+* Test if "L_curve" parameter is read and is a property of GRNstruct
+* Test if "L_curve" parameter is equal to 0 or 1
+* Test if "Deletion" parameter does not exist in optimization_parameters worksheet
+
+===  ===
+==== General Overview ====
+
+===== Tested Cases =====
+
+
+
+===  ===
+==== General Overview ====
+
+===== Tested Cases =====
+
+
+
+===  ===
+
+== Verifying Output Sheets ==
+
+=== Check that Input Worksheets are Copied Over to the Output ===
+==== General Overview ====
+
+===== Tested Cases =====
+
+
+=== Check Sigma Values ===
+==== General Overview ====
+Verify that the standard deviations are calculated correctly and the corresponding output sigma worksheet is produced.
+===== Tested Cases =====
+
+
+=== Check Simulation Timepoints in Optimization Parameters is Used for the Optimized log2 Expressions  ===
+==== General Overview ====
+Check that the correct set of timepoints that the user specifies in the optimization parameters worksheet as "simulation_timepoints" is exactly what is used for the forward simulation.
+===== Tested Cases =====
+
+
+=== Check that Gene Expression Graphs Exist ===
+==== General Overview ====
+GRNmap will save the figures generated for each run if the user enters make_graphs = 1 in the optimization_parameters worksheet.
+===== Tested Cases =====
+
+=== Check Optimization Diagnostic Figure ===
+==== General Overview ====
+If the number of iterations goes over 100, we expect GRNmap to save the "optimization_diagnostics" figure.
+===== Tested Cases =====
+
+
+=== Check Sheets Produced Only When Intended ===
+==== General Overview ====
+Based on user-specified optimization parameters, GRNmap will produce the necessary output worksheets:
+* If fix_b = 0 and fix_P = 0, then the expected output workbook should include an "optimized_threshold_b" and "optimized_production_rates" worksheets.
+===== Tested Cases ===== 
