@@ -41,7 +41,7 @@ GRNmap iteratively estimates the parameters of the model. This can take a very l
 We have created a test file where the parameters are set so that GRNmap performs less than 100 iterations to estimate the parameters of the model. After running the estimation part of the code, it checks to see if the optimization diagnostic figure was created in the local directory. We use the following file
 
 * /test_files/optimzation_diagnostic_test/optimization_diagnostic_under_100_iterations_test.xlsx
- 
+
 ==== Sixteen ====
 ====== General Overview ======
 Testing to ensure that the input sheet is formatted correctly.
