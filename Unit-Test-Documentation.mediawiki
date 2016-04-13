@@ -165,3 +165,33 @@ Each alpha value used in the L-curve analysis produces a set of outputs, includi
 ===== Tested Cases =====
 The following file is located in the "test_files\perturbation_tests\math_post_L-curve_corrected\" directory:
 * 4-genes_6-edges_artificial-data_Sigmoidal_estimation_fixb-1_fixP-1_no-graph_test1_LCurve_make_graphs.xlsx
+
+== Forward Simulation Test ==
+=== Check the correctness of the forward simulation ===
+==== General Overview ====
+
+===== Tested Cases =====
+* 4 by 4 gene network, that is, all four of the genes are controlling and being controlled. (The hardcoded values were taken from the file "sixteen_tests\4-genes_6-edges_artificial-data_Sigmoidal_forward_graph")
+** The following values used:
+**# GRNstruct.microData(1).deletion and GRNstruct.microData(2).deletion
+**# GRNstruct.degrates
+**# GRNStruct.GRNParams:
+**#* prorate
+**#* b
+**#* adjacency_mat
+**#* wtmat
+**#* x0
+**#* is_forced
+**# GRNstruct.controlParams:
+**#* production_function
+**#* simulation_timepoints
+**# global variables:
+**#* adjacency_mat
+**#* b = GRNstruct.GRNParams.b;
+**#* degrate = GRNstruct.degRates;
+**#* fix_b = 1;
+**#* is_forced = GRNstruct.GRNParams.is_forced;
+**#* num_genes = 4;
+**#* prorate = GRNstruct.GRNParams.prorate;
+**#* wts = ones(6,1);
+**#* deletion = 0;
