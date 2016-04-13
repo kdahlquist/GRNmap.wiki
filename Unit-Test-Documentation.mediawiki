@@ -84,7 +84,8 @@ If the number of iterations goes over 100, we expect GRNmap to save the "optimiz
 
 === Check Sheets Produced Only When Intended ===
 Based on user-specified optimization parameters, GRNmap will produce the necessary output worksheets:
-* If fix_b = 0 and fix_P = 0, then the expected output workbook should include an "optimized_threshold_b" and "optimized_production_rates" worksheets.
+* We only estimate the thresholds in the Sigmoidal model. We will only see 'optimized_thresholds' sheet if estimate_params=1, production_function=Sigmoid, and fix_b = 0.
+* We can estimate the production rates in both production functions. We will only see 'optimized_production_ratess' sheet if estimate_params=1, and production_function=Sigmoid, and fix_P = 0. 
 
 === Verifying that the Optimization Diagnostic is Correct ===
 This test verifies that GRNmap outputs the expected optimization diagnostic sheet. This test checks both numeric values and strings.
