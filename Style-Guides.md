@@ -1,1 +1,2 @@
-Here is a [documentations guide.](http://www.mathworks.com/matlabcentral/fileexchange/46056-matlab-style-guidelines-2-0)
+* Here is a [documentations guide.](http://www.mathworks.com/matlabcentral/fileexchange/46056-matlab-style-guidelines-2-0)
+* Usability study of CamelCase versus under_score:  [Binkley, D., Davis, M., Lawrie, D., & Morrell, C. (2009, May). To camelcase or under_score. In Program Comprehension, 2009. ICPC'09. IEEE 17th International Conference on (pp. 158-167).](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5090039&tag=1)
