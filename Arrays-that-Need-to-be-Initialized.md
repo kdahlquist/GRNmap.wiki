@@ -40,6 +40,7 @@ __Unnecessary assignments:__
 -
 __Between readInputSheet and lse, the following assignments to global variables are repeated:__
 * is_forced     = GRNstruct.GRNParams.is_forced;
+
 __and the following might be unnecessary in readInputSheet:__
 * num_genes     = GRNstruct.GRNParams.num_genes;
 * num_times     = GRNstruct.GRNParams.num_times;
