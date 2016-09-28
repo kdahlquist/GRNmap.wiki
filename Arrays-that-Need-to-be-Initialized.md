@@ -8,7 +8,6 @@ __ReadInputSheet__
 * GRNstruct.GRNParams.no_inputs, .is_forced, .num_forced
 * GRNstruct.GRNParams.x0
 * GRNstruct.GRNParams.positions
-* _Move GRNstruct.GRNParams.nData and GRNstruct.GRNParams.minLSE_
 * _Move GRNstruct.microData.avg/log2FC.avg and .stdev_
 
 __LSE__
