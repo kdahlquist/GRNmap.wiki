@@ -37,7 +37,7 @@ __general_least_squares_error__
 __This routine changes the values of the following arrays:__
 * global: wts, SSE
 
-__Unnecessary assignments:__
+__Variables that can probably be parametrize:__
 -
 __Between readInputSheet and lse, the following assignments to global variables are repeated:__
 * is_forced     = GRNstruct.GRNParams.is_forced;
