@@ -1,11 +1,12 @@
 __ReadInputSheet__
 -
 __The following are raw data that are assigned in readInputSheet using xlsread:__
-* GRNstruct.microData(index).data
-* GRNstruct.degRates
-* GRNstruct.GRNParams.wtmat
-* GRNstruct.GRNParams.adjacency_mat
-* GRNstruct.GRNParams.prorate
+* GRNstruct.microData(index).data,
+* GRNstruct.degRates,
+* GRNstruct.GRNParams.wtmat,
+* GRNstruct.GRNParams.adjacency_mat,
+* GRNstruct.GRNParams.prorate,
+* b / GRNstruct.GRNParams.b,
 * parms0
 
 __The following arrays are taken directly from the "optimization_parameters" worksheet:__
@@ -26,10 +27,10 @@ __The following are calculated:__
 __LSE__
 -
 __lse changes these values:__
-* global: log2FC(index).simulation_timepoints
-* GRNstruct.locals.initial_guesses
-* GRNstruct.locals.estimated_guesses
-* GRNstruct.GRNOutput.SSE 
+* global: log2FC(index).simulation_timepoints,
+* GRNstruct.locals.initial_guesses,
+* GRNstruct.locals.estimated_guesses,
+* GRNstruct.GRNOutput.SSE,
 
 __general_least_squares_error__
 -
