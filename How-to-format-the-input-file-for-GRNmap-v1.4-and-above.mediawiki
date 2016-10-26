@@ -1,10 +1,10 @@
 == production_rates sheet ==
 
-This sheet contains initial guesses for the production rate parameters, ''P'', for all genes in the network.  Assuming that the system is in steady state with the relative expression of all genes equal to 1, (P/2) - lambda = 0, where lambda is the degradation rate, is a reasonable initial guess.  The sheet should contain two columns (from left to right) entitled, "id", "production_rate".  The id is an identifier that the user will use to identify a particular gene. The "production_rate" column should then contain the initial guesses for the ''P'' parameter as described above.  The genes should be listed in the same order in all the sheets in the Excel workbook.
+This sheet contains initial guesses for the production rate parameters, ''P'', for all genes in the network.  Assuming that the system is in steady state with the relative expression of all genes equal to 1, (P/2) - lambda = 0, where lambda is the degradation rate, is a reasonable initial guess.  The sheet should contain two columns (from left to right) entitled, "id", "production_rate".  The id is an identifier that the user will use to identify a particular gene. The "production_rate" column should then contain the initial guesses for the ''P'' parameter as described above, rounded to four decimal places. The genes should be listed in the same order in all the sheets in the Excel workbook.
 
 == degradation_rates sheet ==
 
-This sheet contains degradation rates for all genes in the network, which are provided by the user.  Currently, the Dahlquist Lab is using data based on published protein half-life data from [http://www.pnas.org/content/103/35/13004 Belle et al. (2006)]. We converted the half-life data values to the degradation rates by taking the natural log of the half-life and dividing by 2.  The sheet should contain two columns (from left to right) entitled "id", and "degradation_rate".  The id is an identifier that the user will use to identify a particular gene. The "degradation_rate" column should then contain the degradation rate for the corresponding gene as described above. The genes should be listed in the same order in all the sheets in the Excel workbook.
+This sheet contains degradation rates for all genes in the network, which are provided by the user.  Currently, the Dahlquist Lab is using data based on published protein half-life data from [http://www.pnas.org/content/103/35/13004 Belle et al. (2006)]. We converted the half-life data values to the degradation rates by taking the natural log of the half-life and dividing by 2. The sheet should contain two columns (from left to right) entitled "id", and "degradation_rate".  The id is an identifier that the user will use to identify a particular gene. The "degradation_rate" column should then contain the absolute value of the degradation rate for the corresponding gene as described above, rounded to four decimal places. The genes should be listed in the same order in all the sheets in the Excel workbook.
 
 == Expression Data Sheets for Individual Yeast Strains ==
 
@@ -48,8 +48,7 @@ Adjacency matrix representation of the gene regulatory network.  The columns cor
 The same format as the “network” sheet above.  These are the initial guesses for the estimation of the weight parameters, ''w''. Since these weights are initial guesses which will be optimized by GRNmap, the content of this sheet can be identical to the network sheet.
 
 == optimization_parameters sheet ==
-
-The optimization_parameters sheet should have the following:
+The optimization_parameters sheet should have two columns (from left to right) entitled, "optimization_parameter" and "value". The "optimization_parameter" column should contain the following:
 * alpha: Penalty term weighting (from the L-curve analysis)
 * kk_max: Number of times to re-run the optimization loop. In some cases re-starting the optimization loop can improve performance of the estimation.
 * MaxIter: Number of times MATLAB iterates through the optimization scheme. If this is set too low, MATLAB will stop before the parameters are optimized.
