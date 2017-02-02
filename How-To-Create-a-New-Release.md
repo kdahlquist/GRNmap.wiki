@@ -37,3 +37,5 @@ Once we have created a version of the software that we are ready to release, we 
 5. Once we have the zip file, go to the GRNmap repository and go to the release sections. It should be in the ribbon close to the top of the page. Once you're in the Release Page, click on the "Draft a new release" button. Here, choose the tag we've just created in the master branch. The tag version should say something like vx.x@Target:master. Input the title and the description of the new version. Upload the zip file containing the executable into the section that says "Attach binaries by dropping them here or selecting them."
 
 6. Save the release as a draft. When all team members are satisfied with the draft, release the draft by clicking on "Release Draft".
+
+Note to update this page with checklist about updating About page, News page, Zenodo-derived DOI, etc.
