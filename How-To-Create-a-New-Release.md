@@ -38,4 +38,4 @@ Once we have created a version of the software that we are ready to release, we 
 
 6. Save the release as a draft. When all team members are satisfied with the draft, release the draft by clicking on "Release Draft".
 
-Note to update this page with checklist about updating About page, News page, Zenodo-derived DOI, etc.
+Note to update this page with checklist about updating About page, News page, Zenodo-derived DOI, etc. See https://github.com/dondi/GRNsight/wiki/Release-Procedure for reference.
