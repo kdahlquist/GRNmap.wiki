@@ -8,3 +8,4 @@ A gene regulatory network (GRN) consists of a set of transcription factors that 
 
 Comments by @kdahlquist
 * Since v1.4.4, we have focused on changes "under the hood" and not on things that affect the user experience, per se.
+* This is important, GRNmap is not tied to yeast; it can be used with data from any species (it's also not tied specifically to microarray data, just to expression data provided in log2 fold change form).
