@@ -1,1 +1,1 @@
-Equation goes in here.
+1Ndata∑g∑t∑f(Xgtf−X¯gt⋅)2
