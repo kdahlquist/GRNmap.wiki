@@ -1,4 +1,4 @@
-Title: Restructuring the Data Architecture of GRNmap, a Gene Regulatory Network Modeling Application
+Title: Paying off our Technical Debt for GRNmap, a Gene Regulatory Network Modeling Application
 
 John L. Lopez, Justin Kyle T. Torres, John David N. Dionisio, Ben G. Fitzpatrick, Kam D. Dahlquist
 
