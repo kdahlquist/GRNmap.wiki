@@ -1,11 +1,13 @@
 Once we have created a version of the software that we are ready to release, we have to take following steps. 
 
-1. At this point we have updated the MATLAB code in the beta branch. [Merge](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) the beta branch with the master branch. You do this by first switching to the master branch, then using git merge to merge in the beta branch.
+1. At this point we have updated the MATLAB code in the beta branch. [Merge](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) the beta branch with the master branch. You do this by first switching to the master branch, then using git merge to merge in the beta branch. Then, push your merge to master.
 
     ``` bash
     $ git checkout master
     Switched to branch 'master' 
     $ git merge beta
+    $ git push
+
     ```
 
 2. You should already be in the master branch at this point. Now we must create a tag. The version number convention that we follow is that the release versions of GRNmap will be of the form version x.a, where x is any number and a is even. So versions 1.2, 2.0,6.80, and 3.12 are all release versions, since the number after the point is an even number.
