@@ -1,2 +1,1 @@
 ![](https://github.com/kdahlquist/GRNmap/blob/master/documents/GRNmap%20Activity%20Diagram.jpg)
-For a better image click on the [link](https://raw.githubusercontent.com//kdahlquist/GRNmap/blob/master/documents/GRNmap%20Activity%20Diagram.jpg).
